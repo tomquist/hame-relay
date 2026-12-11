@@ -261,7 +261,9 @@ class HexUtil {
     for (let i = 0; i < size; i++) {
       j = (j + p[i] + key[i % keyLen]) % size;
       // Swap p[i] and p[j]
-      [p[i], p[j]] = [p[j], p[i]];
+      const tmp = p[i];
+      p[i] = p[j];
+      p[j] = tmp;
     }
     return p;
   }
