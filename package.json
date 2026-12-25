@@ -26,7 +26,7 @@
   "devDependencies": {
     "@types/node": "^22.20.8",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.99.0",
     "rimraf": "^6.1.5",
     "tsrs": "^0.25.0-ts7.1.0-beta",
     "tsx": "^4.23.16"
